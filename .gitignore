@@ -1,0 +1,6 @@
+# Unzipped raw CSVs are about 300 MB; the zipped originals are committed instead
+data/raw/*.csv
+data/raw/__MACOSX/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
