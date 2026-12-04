@@ -3,8 +3,10 @@
 This repo has the data and analysis code for my DS 201 final project (Principles of Data Science, Fall 2026, Lafayette College).
 
 **Author:** A I Sufian Murad Protik
-**Web app:** https://major-vs-college.streamlit.app/ 
-**Analysis:** https://github.com/ai-protik/Major-vs-College-Analysis
+
+**Web app:** https://major-vs-college.streamlit.app/
+
+**App code:** https://github.com/ai-protik/Major-vs-College-App
 
 ## The question
 
